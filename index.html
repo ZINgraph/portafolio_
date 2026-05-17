@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        background:#e5e5e5;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    /* CONTENEDOR GENERAL */
+    .wrapper{
+        width:100%;
+        display:flex;
+        justify-content:center;
+    }
+
+    /* COLUMNA CENTRAL */
+    .portfolio{
+        width:100%;
+        max-width:800px;
+        background:#ffffff;
+    }
+
+    /* HOJAS */
+    .sheet{
+        width:100%;
+        display:block;
+    }
+
+    .sheet img{
+        width:100%;
+        height:auto;
+        display:block;
+    }
+
+    /* FOOTER */
+    footer{
+        width:100%;
+        padding:80px 20px 100px;
+        text-align:center;
+        background:#ffffff;
+    }
+
+    .contact-line{
+        font-size:14px;
+        color:#666;
+        letter-spacing:1px;
+        line-height:1.8;
+    }
+
+    /* MOBILE */
+    @media (max-width:820px){
+
+        body{
+            background:#ffffff;
+        }
+
+        .portfolio{
+            max-width:100%;
+        }
+
+        footer{
+            padding:60px 20px 80px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <main class="portfolio">
+
+        <section class="sheet">
+            <img src="img/port01.png" alt="Portfolio 01">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port02.png" alt="Portfolio 02">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port03.png" alt="Portfolio 03">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port04.png" alt="Portfolio 04">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port05.png" alt="Portfolio 05">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port06.png" alt="Portfolio 06">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port07.png" alt="Portfolio 07">
+        </section>
+
+        <section class="sheet">
+            <img src="img/port08.png" alt="Portfolio 08">
+        </section>
+
+        <footer>
+            <div class="contact-line">
+                vectoreszin@gmail.com<br>
+                +54 9 342 584 3447
+            </div>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
